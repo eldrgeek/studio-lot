@@ -1,0 +1,627 @@
+{
+  "generated_at": "2026-12-06T16:51:20Z",
+  "budget": 5,
+  "cues": [
+    {
+      "id": "session_01XfKYcdNc7v8z74K94KrFUV",
+      "kind": "hand",
+      "project": "frontrow-rooms",
+      "session": "session_01XfKYcdNc7v8z74K94KrFUV",
+      "title": "Mike's calls: keep SOMA Guide separate from Yeshie; Tauri for desktop app; store listings needing sign-in",
+      "detail": "PR #20 merged; awaiting Mike's 3 calls on later phases",
+      "where": "@SR › SR: Build remote pointer and control for shared screens",
+      "thread_url": "https://claude.ai/code/session_01XfKYcdNc7v8z74K94KrFUV",
+      "options": [
+        {
+          "label": "Guide me now"
+        },
+        {
+          "label": "Tomorrow"
+        },
+        {
+          "label": "Pass back: not mine"
+        }
+      ],
+      "age_days": 27.6,
+      "age_label": "28d",
+      "rank": 1
+    },
+    {
+      "id": "session_01XfKYcaHMHDBKSYsPB3hCLW",
+      "kind": "hand",
+      "project": "ai-wtf",
+      "session": "session_01XfKYcaHMHDBKSYsPB3hCLW",
+      "title": "In the Bluesky tab: click the pencil on the photo circle, pick aiwtf-avatar-800.png from Projects/social-assets, then click Continue",
+      "detail": "Bluesky avatar upload needs Mike's photo pick",
+      "where": "@WTF › WTF: Set up social media presences",
+      "thread_url": "https://claude.ai/code/session_01XfKYcaHMHDBKSYsPB3hCLW",
+      "options": [
+        {
+          "label": "Guide me now"
+        },
+        {
+          "label": "Tomorrow"
+        },
+        {
+          "label": "Pass back: not mine"
+        }
+      ],
+      "age_days": 13.6,
+      "age_label": "14d",
+      "rank": 1
+    },
+    {
+      "id": "session_01XfKYcZoNnjNnLZGWRt6kfh",
+      "kind": "hand",
+      "project": "soma-guide",
+      "session": "session_01XfKYcZoNnjNnLZGWRt6kfh",
+      "title": "Pick open link vs token link, then say go to start Phase 1",
+      "detail": "scope doc done; awaits Mike's link-access call and go",
+      "where": "@SG › SG: Scope Guide ask-anything help",
+      "thread_url": "https://claude.ai/code/session_01XfKYcZoNnjNnLZGWRt6kfh",
+      "options": [
+        {
+          "label": "Guide me now"
+        },
+        {
+          "label": "Tomorrow"
+        },
+        {
+          "label": "Pass back: not mine"
+        }
+      ],
+      "age_days": 5.8,
+      "age_label": "6d",
+      "rank": 1
+    },
+    {
+      "id": "session_01XfKYcYsEBiNNuiz1sSJ8Hz",
+      "kind": "decision",
+      "project": "frontrow-rooms",
+      "session": "session_01XfKYcYsEBiNNuiz1sSJ8Hz",
+      "title": "Reply 'deploy' to ship the recordings deploy",
+      "detail": "YouTube question answered; recordings deploy awaits your 'deploy'",
+      "where": "@SR › SR: Add per-person recordings and transcripts",
+      "thread_url": "https://claude.ai/code/session_01XfKYcYsEBiNNuiz1sSJ8Hz",
+      "options": [
+        {
+          "label": "Yes, do it",
+          "irreversible": true
+        },
+        {
+          "label": "Ask me tomorrow"
+        },
+        {
+          "label": "Pass back: not mine"
+        }
+      ],
+      "age_days": 27.2,
+      "age_label": "27d",
+      "rank": 2
+    },
+    {
+      "id": "session_01XfKYcdC6cN6pk5r6RS4Y6a",
+      "kind": "decision",
+      "project": "frontrow-rooms",
+      "session": "session_01XfKYcdC6cN6pk5r6RS4Y6a",
+      "title": "Run `ops/update.sh main` on the VPS, or say the word and I'll retry the deploy",
+      "detail": "PR #21 merged; VPS still on old main, deploy not run",
+      "where": "@SR › SR: Expose room members and messages for Accord",
+      "thread_url": "https://claude.ai/code/session_01XfKYcdC6cN6pk5r6RS4Y6a",
+      "options": [
+        {
+          "label": "Yes, do it",
+          "irreversible": true
+        },
+        {
+          "label": "Ask me tomorrow"
+        },
+        {
+          "label": "Pass back: not mine"
+        }
+      ],
+      "age_days": 27.1,
+      "age_label": "27d",
+      "rank": 2
+    }
+  ],
+  "stockroom": 24,
+  "zones": [
+    {
+      "name": "Main stages · on the portfolio now",
+      "size": "main",
+      "stages": [
+        {
+          "handle": "@CE",
+          "name": "Coaching and Future of Work",
+          "state": "Top priority: coaching AI-human teams with Eric. The familiars sign-up page is on preview, the 3-minute film rough cut v0 exists, and rehearsal round 1 (10-30) met 4 of 7 customer needs. inthefutureof.work still has no S",
+          "status_label": "STATUS 34d old",
+          "mail": 5,
+          "crew": [
+            {
+              "title": "Open a SOMA Rooms room and send Eric the invite, so the coaching team ",
+              "mark": "decision",
+              "age": "34d"
+            },
+            {
+              "title": "Say whether payments go live now; the 10-12 ask 'Switch on payments th",
+              "mark": "decision",
+              "age": "34d"
+            }
+          ],
+          "alarm": true,
+          "look": "dim",
+          "crew_note": "no crews checked in yet"
+        },
+        {
+          "handle": "@SR",
+          "name": "SOMA Rooms",
+          "state": "SOMA Rooms v1 is live at https://vps.mike-wolf.com/soma-rooms/ and carries rooms from now on: the chief of staff settled es-0gnr on 11-06 (soma-rooms is the line; the older team room gets repairs only; R13 stands; g-027'",
+          "status_label": "STATUS 31d old",
+          "mail": 10,
+          "crew": [
+            {
+              "title": "SR: Build remote pointer and control for shared screens",
+              "mark": "hand",
+              "age": "28d",
+              "url": "https://claude.ai/code/session_01XfKYcdNc7v8z74K94KrFUV"
+            },
+            {
+              "title": "SR: Expose room members and messages for Accord",
+              "mark": "decision",
+              "age": "27d",
+              "url": "https://claude.ai/code/session_01XfKYcdC6cN6pk5r6RS4Y6a"
+            },
+            {
+              "title": "SR: Add per-person recordings and transcripts",
+              "mark": "decision",
+              "age": "27d",
+              "url": "https://claude.ai/code/session_01XfKYcYsEBiNNuiz1sSJ8Hz"
+            },
+            {
+              "title": "SR: Perform plays in FrontRow Theater",
+              "mark": "decision",
+              "age": "27d",
+              "url": "https://claude.ai/code/session_01XfKYcdKpSuq1joKm7scL5G"
+            },
+            {
+              "title": "SR: Build guest-AI ledger and approved jobs",
+              "mark": "review",
+              "age": "26d",
+              "url": "https://claude.ai/code/session_01XfKYcac1hX9Cu3Mh7XgyVf"
+            },
+            {
+              "title": "SR: Reunite main and the live branch",
+              "mark": "decision",
+              "age": "20d",
+              "url": "https://claude.ai/code/session_01XfKYcZs33dGK9bfKFMqaoQ"
+            },
+            {
+              "title": "SR: Finish onboarding and record a clean take",
+              "mark": "decision",
+              "age": "17d",
+              "url": "https://claude.ai/code/session_01XfKYcZWuqSgqGW9YzvNbPE"
+            },
+            {
+              "title": "Be one of two people in a production room; opening the coaching room f",
+              "mark": "decision",
+              "age": "31d"
+            }
+          ],
+          "alarm": true,
+          "look": "dim",
+          "crew_note": "no crews checked in yet"
+        },
+        {
+          "handle": "@FRT",
+          "name": "Front Row Theater",
+          "state": null,
+          "status_label": "no STATUS",
+          "mail": 5,
+          "crew": [],
+          "alarm": false,
+          "look": "unreported",
+          "crew_note": "no crews checked in yet"
+        }
+      ]
+    },
+    {
+      "name": "The floor manager's booth",
+      "size": "wide",
+      "stages": [
+        {
+          "handle": "@EM",
+          "name": "Engineering Management",
+          "state": null,
+          "status_label": "",
+          "mail": 32,
+          "crew": [
+            {
+              "title": "EM: Build the Studio Lot view of all work",
+              "mark": "working",
+              "age": "2h",
+              "url": "https://claude.ai/code/project/chan_013x7NJAVYSPvG4Hd9bLSdUx?thread=cmsg_013x7NJAVYSPvG4Hd9bLSdUx2tUjuMSWdN1NfaimsoYrju"
+            },
+            {
+              "title": "EM: Build a skill to spin off projects",
+              "mark": "decision",
+              "age": "7d",
+              "url": "https://claude.ai/code/session_01XfKYcbhsSeicB9RuyAZmzZ"
+            },
+            {
+              "title": "EM: Scout and adopt outside video skills",
+              "mark": "review",
+              "age": "3d",
+              "url": "https://claude.ai/code/session_01XfKYcZq3jfaFKUXcKbhnzE"
+            },
+            {
+              "title": "EM: Design shared @ORI work with GigSalad",
+              "mark": "decision",
+              "age": "47h",
+              "url": "https://claude.ai/code/session_01XfKYca7Ui7ZADowvFJyQDi"
+            }
+          ],
+          "alarm": true,
+          "look": "lit",
+          "crew_note": "no crews checked in yet"
+        },
+        {
+          "handle": "@OPS",
+          "name": "Estate operations",
+          "state": "Lead turn 2026-12-06 13:07Z. Five open mail items: #545, #526, #436, #132, #116. Four open builder tasks still have no reports in this brief: #599 (filed 2026-12-05 13:10Z), #448, #339 (filed 2026-11-25 08:24Z), and #316",
+          "status_label": "STATUS 4h",
+          "mail": 5,
+          "crew": [],
+          "alarm": false,
+          "look": "lit",
+          "crew_note": "no crews checked in yet"
+        }
+      ]
+    },
+    {
+      "name": "Side stages",
+      "size": "side",
+      "stages": [
+        {
+          "handle": "@SS",
+          "name": "SOMA Studios",
+          "state": "The app kit is portfolio place 2. SOMA Forge has been live since 10-21 at soma-forge.netlify.app. The kit spec bead sp-zf0 has been in progress for 17 days.",
+          "status_label": "STATUS 34d old",
+          "mail": 9,
+          "crew": [
+            {
+              "title": "SS: Rebrand SOMA Studios as SoMA",
+              "mark": "decision",
+              "age": "6d",
+              "url": "https://claude.ai/code/session_01XfKYcaRbsse3q3wvesvfEg"
+            },
+            {
+              "title": "Weekly introspection refresh",
+              "mark": "review",
+              "age": "27d",
+              "url": "https://claude.ai/code/session_01XfKYcdNKm9LdFfqYFVvYzd"
+            },
+            {
+              "title": "SS: Recommend SoMA video branding and credits",
+              "mark": "review",
+              "age": "9d",
+              "url": "https://claude.ai/code/session_01XfKYcZ7uUKyhLED5s4StVc"
+            }
+          ],
+          "alarm": true,
+          "look": "dim",
+          "crew_note": "no crews checked in yet"
+        },
+        {
+          "handle": "@AC",
+          "name": "Accords",
+          "state": "Live and kept running at no more than a quarter of the effort. Phone comments post again (proof-sdk PR 32, live 11-02), and leaving Writing works on phones (PR 31, live 11-01).",
+          "status_label": "STATUS 34d old",
+          "mail": 3,
+          "crew": [],
+          "alarm": false,
+          "look": "unreported",
+          "crew_note": "no crews checked in yet"
+        },
+        {
+          "handle": "@PA",
+          "name": "Partner AI program",
+          "state": "Seed Watcher remains reported published. Mails #132 and #436 contain no new @PA artifact count, thread export, orphan count, PR link, or CI result as of 2026-12-06T13:07Z.",
+          "status_label": "STATUS 4h",
+          "mail": 2,
+          "crew": [
+            {
+              "title": "Send the 5 Partner AI messages with your personal touch, including the",
+              "mark": "decision",
+              "age": "4h"
+            }
+          ],
+          "alarm": true,
+          "look": "lit",
+          "crew_note": "no crews checked in yet"
+        },
+        {
+          "handle": "@FS",
+          "name": "Films, songs and posts",
+          "state": "Holding steady at 2026-12-05T16:07Z with 4 open mail threads (#481, #436, #193, #132) and 1 open builder task (#484, https://github.com/eldrgeek/projects-meta/issues/484). No new @FS mail, replies, or builder output arri",
+          "status_label": "STATUS 25h",
+          "mail": 4,
+          "crew": [
+            {
+              "title": "Watch the 85-second 'Making of SOMA Studios' first cut and say publish",
+              "mark": "decision",
+              "age": "25h"
+            },
+            {
+              "title": "On ask #485 (https://github.com/eldrgeek/projects-meta/issues/485) for",
+              "mark": "decision",
+              "age": "25h"
+            }
+          ],
+          "alarm": true,
+          "look": "dim",
+          "crew_note": "no crews checked in yet"
+        }
+      ]
+    },
+    {
+      "name": "Parked",
+      "size": "side",
+      "stages": [
+        {
+          "handle": "@PM",
+          "name": "PlayMaker · parked",
+          "state": "On hold since 10-30 by Mike's word; the scoreboard targets are suspended. The live site is playmaker-mw.netlify.app, last shipped 10-27 (front door hero). 8 beads are in progress, and pm-h649, pm-e8p0 and pm-wytu have ha",
+          "status_label": "STATUS 34d old",
+          "mail": 4,
+          "crew": [],
+          "alarm": false,
+          "look": "dim",
+          "crew_note": "dark by your choice"
+        },
+        {
+          "handle": "@OZ",
+          "name": "OLLI and AIs in Zoom · parked",
+          "state": "The relay remains reported online after 1 AppleDouble persona file was quarantined. Builder tasks #268 and #376 remain open. No commit, test result, copy-path evidence, or canonical-source recommendation arrived as of 20",
+          "status_label": "STATUS 4h",
+          "mail": 3,
+          "crew": [],
+          "alarm": false,
+          "look": "dim",
+          "crew_note": "dark by your choice"
+        }
+      ]
+    },
+    {
+      "name": "Other stages",
+      "size": "side",
+      "stages": [
+        {
+          "handle": "@ASH",
+          "name": "Adam Sherman",
+          "state": "Onboarded. Website work under way: a mailing-list signup is going onto Adam's home page (Squarespace + Google Sheet + Gmail). Restoration-business idea parked.",
+          "status_label": "STATUS 15d old",
+          "mail": 2,
+          "crew": [
+            {
+              "title": "Ask Adam what he most wants from the site, and connect his Google Driv",
+              "mark": "decision",
+              "age": "15d"
+            }
+          ],
+          "alarm": true,
+          "look": "dim",
+          "crew_note": "no crews checked in yet"
+        },
+        {
+          "handle": "@WTF",
+          "name": "AI WTF",
+          "state": "New project: Mike's home-base podcast about AI: the wins, failures and weirdness of working with an AI team, told by Mike with help from the team, with invited guests who have their own following (Noel, Greg). Sibling sh",
+          "status_label": "STATUS 25d old",
+          "mail": 5,
+          "crew": [
+            {
+              "title": "WTF: Brand the podcast and intro sting",
+              "mark": "decision",
+              "age": "25d",
+              "url": "https://claude.ai/code/session_01XfKYcd3drn8yFMxYiFBUbe"
+            },
+            {
+              "title": "WTF: Make daily recap videos",
+              "mark": "decision",
+              "age": "15h",
+              "url": "https://claude.ai/code/session_01XfKYcbdQ4v3nVGYmj8CjrR"
+            },
+            {
+              "title": "WTF: Set up social media presences",
+              "mark": "hand",
+              "age": "14d",
+              "url": "https://claude.ai/code/session_01XfKYcaHMHDBKSYsPB3hCLW"
+            }
+          ],
+          "alarm": true,
+          "look": "dim",
+          "crew_note": "no crews checked in yet"
+        },
+        {
+          "handle": "@MTE",
+          "name": "The Making of The Estate",
+          "state": "Works page daily editor pass is live; PR #37 (works-editor daily pass 2026-11-07) merged 2026-11-07. Weekly project review procedure written (_estate/projects/_reviewer/) but its Sunday scheduled task is not installed on",
+          "status_label": "STATUS 30d old",
+          "mail": 3,
+          "crew": [
+            {
+              "title": "Decide whether to hide ~95 old CodeSandbox/StackBlitz repos from the p",
+              "mark": "decision",
+              "age": "30d"
+            }
+          ],
+          "alarm": true,
+          "look": "dim",
+          "crew_note": "no crews checked in yet"
+        },
+        {
+          "handle": "@ML",
+          "name": "AI and Mike Levin",
+          "state": null,
+          "status_label": "no STATUS",
+          "mail": 3,
+          "crew": [
+            {
+              "title": "ML: Build animated Levin starter pack",
+              "mark": "decision",
+              "age": "6d",
+              "url": "https://claude.ai/code/session_01XfKYcawPGsFWcfJbEqdY71"
+            }
+          ],
+          "alarm": true,
+          "look": "dim",
+          "crew_note": "no crews checked in yet"
+        },
+        {
+          "handle": "@ORI",
+          "name": "Origink",
+          "state": null,
+          "status_label": "no STATUS",
+          "mail": 6,
+          "crew": [
+            {
+              "title": "ORI: Set up shared board with Mark's team",
+              "mark": "decision",
+              "age": "3d",
+              "url": "https://claude.ai/code/session_01XfKYcZMhSZQ8Hi1pu3NCQc"
+            }
+          ],
+          "alarm": true,
+          "look": "dim",
+          "crew_note": "no crews checked in yet"
+        },
+        {
+          "handle": "@SG",
+          "name": "SOMA Guide",
+          "state": "Handoff from @SR picked up: rules in project memory, PROJECT.md filled. Guide 0.1.6 waits on Google's review; PRs #87/#88 merged to soma-rooms, not deployed (@SR's). Install-link work not started.",
+          "status_label": "STATUS 7d old",
+          "mail": 3,
+          "crew": [
+            {
+              "title": "SG: Scope Guide ask-anything help",
+              "mark": "hand",
+              "age": "6d",
+              "url": "https://claude.ai/code/session_01XfKYcZoNnjNnLZGWRt6kfh"
+            },
+            {
+              "title": "Rule on the @SG/@SR split in HANDOFF.md",
+              "mark": "decision",
+              "age": "7d"
+            },
+            {
+              "title": "Say when the extension gets its own repo (rec: after the install page ",
+              "mark": "decision",
+              "age": "7d"
+            }
+          ],
+          "alarm": true,
+          "look": "dim",
+          "crew_note": "no crews checked in yet"
+        },
+        {
+          "handle": "@WP",
+          "name": "The Making of Witness Projection",
+          "state": null,
+          "status_label": "no STATUS",
+          "mail": 4,
+          "crew": [
+            {
+              "title": "WP: Teach Izzy to contribute to our repos",
+              "mark": "decision",
+              "age": "26d",
+              "url": "https://claude.ai/code/session_01XfKYcab5PhSzFuHXEUnKyW"
+            }
+          ],
+          "alarm": true,
+          "look": "dim",
+          "crew_note": "no crews checked in yet"
+        }
+      ]
+    }
+  ],
+  "booths": [
+    {
+      "handle": "@ACIM",
+      "name": "AI Course In MirAIcles"
+    },
+    {
+      "handle": "@CD",
+      "name": "Charles Daniels"
+    },
+    {
+      "handle": "@CC",
+      "name": "Chris Clark"
+    },
+    {
+      "handle": "@CF",
+      "name": "Cognitive Framework"
+    },
+    {
+      "handle": "@JF",
+      "name": "Jared Foundary"
+    },
+    {
+      "handle": "@MM",
+      "name": "Mac Managment"
+    },
+    {
+      "handle": "@PC",
+      "name": "PodCasts (@PC)"
+    },
+    {
+      "handle": "@SP",
+      "name": "Screen Pipe"
+    },
+    {
+      "handle": "@SEE",
+      "name": "SeeSay"
+    },
+    {
+      "handle": "@UD",
+      "name": "Understanding Daniel"
+    },
+    {
+      "handle": "@VP",
+      "name": "Voice performance"
+    }
+  ],
+  "plants": [
+    {
+      "name": "GitHub",
+      "value": "mail and rosters read",
+      "level": "ok"
+    },
+    {
+      "name": "Mac jobs",
+      "value": "17 of 154 unhealthy",
+      "level": "warn"
+    },
+    {
+      "name": "Claude Max 20x",
+      "value": "34% used · resets 2026-12-10",
+      "level": "ok"
+    },
+    {
+      "name": "ChatGPT Pro Lite (Codex)",
+      "value": "0% used",
+      "level": "ok"
+    },
+    {
+      "name": "Google AI Pro (Google One 5 TB), Antigravity",
+      "value": "0 of 6 scheduler runs today",
+      "level": "ok"
+    },
+    {
+      "name": "Cursor (Ultra per Keychain sweep; lanes.json says Pro Plus)",
+      "value": "0 of 8 scheduler runs today",
+      "level": "ok"
+    }
+  ],
+  "next_run_at": "2026-12-06T17:50:00Z"
+}
