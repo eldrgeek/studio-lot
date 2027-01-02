@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Studio Lot</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a studio lot seen from above. Fixed stage positions (spatial memory), a call sheet above, the power house below. */
+:root{
+  --floor:#e9ecef; --floor-line:#d3d8dd; --stage:#f8f9fa; --stage-dim:#eef0f2; --ink:#1d232a; --ink-2:#56606b; --ink-3:#8a939c;
+  --lit:#f3c96b; --mike:#d98a00; --mike-bg:#fff3dc; --review:#2f6fb3; --review-bg:#e3eefa; --fail:#c23b2c; --fail-bg:#fbe5e2;
+  --work:#3d8a5a; --outside:#7a6f9b; --stale:#b9c0c7;
+  --display:"Big Shoulders Display","Arial Narrow",Impact,sans-serif; --body:"IBM Plex Sans",system-ui,sans-serif; --mono:"IBM Plex Mono",ui-monospace,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --floor:#15191d; --floor-line:#262c33; --stage:#1e242a; --stage-dim:#191e23; --ink:#e6e9ec; --ink-2:#a3acb5; --ink-3:#6e7882;
+  --lit:#a8812f; --mike:#f0a72a; --mike-bg:#3a2c12; --review:#6ea6e6; --review-bg:#17283b; --fail:#ef6b5c; --fail-bg:#3b1c18;
+  --work:#5fb07d; --outside:#a99bd0; --stale:#4a525a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --floor:#15191d; --floor-line:#262c33; --stage:#1e242a; --stage-dim:#191e23; --ink:#e6e9ec; --ink-2:#a3acb5; --ink-3:#6e7882;
+  --lit:#a8812f; --mike:#f0a72a; --mike-bg:#3a2c12; --review:#6ea6e6; --review-bg:#17283b; --fail:#ef6b5c; --fail-bg:#3b1c18;
+  --work:#5fb07d; --outside:#a99bd0; --stale:#4a525a; color-scheme:dark}
+body{background:var(--floor);color:var(--ink);font-family:var(--body);font-size:14px;line-height:1.45}
+.wrap{max-width:1180px;margin:0 auto;padding-block:20px 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;gap:18px}
+header{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 20px}
+h1{font-family:var(--display);font-weight:800;font-size:40px;letter-spacing:.02em;text-transform:uppercase;margin:0;line-height:1}
+.stamp{font-family:var(--mono);font-size:12px;color:var(--ink-2)}
+.note{font-size:13px;color:var(--ink-2);max-width:70ch;margin:0}
+h2{font-family:var(--display);font-weight:600;font-size:20px;letter-spacing:.06em;text-transform:uppercase;margin:0;color:var(--ink-2)}
+
+/* Call sheet */
+.sheet{background:var(--stage);border:1px solid var(--floor-line);border-radius:6px;padding:14px 16px;display:grid;gap:10px}
+.sheet-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.cues{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.cue{display:grid;grid-template-columns:28px 1fr auto;gap:10px;align-items:start;padding:8px 10px;border-radius:4px;background:var(--mike-bg)}
+.cue.review{background:var(--review-bg)}
+.cue .what{min-width:0}
+.cue b{font-weight:600}
+.cue .where{font-family:var(--mono);font-size:12px;color:var(--ink-2)}
+.age{font-family:var(--mono);font-size:12px;white-space:nowrap;color:var(--ink-2)}
+.age.old{color:var(--mike);font-weight:500}
+.acts{display:flex;flex-wrap:wrap;gap:6px;margin-top:7px;align-items:center}
+.acts button{font:500 12.5px var(--body);border-radius:4px;padding:5px 10px;border:1px solid var(--floor-line);background:var(--stage);color:var(--ink);cursor:pointer}
+.acts button.go{background:var(--ink);color:var(--stage);border-color:var(--ink)}
+.acts button:focus-visible,.acts a:focus-visible{outline:2px solid var(--review);outline-offset:2px}
+.acts a{font-size:12px;color:var(--ink-2);margin-left:4px}
+.acts .tag{font-family:var(--mono);font-size:11px;color:var(--ink-3)}
+.sent{font-size:12.5px;color:var(--work);font-weight:500}
+.stock{font-size:13px;color:var(--ink-2)}
+
+/* glyphs */
+.g{display:inline-block;width:14px;height:14px;vertical-align:-2px;flex:none}
+.g.work{border-radius:50%;background:var(--work)}
+.g.mike{background:var(--mike);transform:rotate(45deg) scale(.82)}
+.g.finger{width:0;height:0;border-left:8px solid transparent;border-right:8px solid transparent;border-bottom:14px solid var(--mike);background:none}
+.g.review{background:var(--review);border-radius:2px}
+.g.outside{border-radius:50%;border:2.5px solid var(--outside);box-sizing:border-box}
+.g.fail{position:relative}
+.g.fail::before,.g.fail::after{content:"";position:absolute;left:6px;top:-1px;width:3px;height:16px;background:var(--fail);transform:rotate(45deg)}
+.g.fail::after{transform:rotate(-45deg)}
+.g.stale{background:repeating-linear-gradient(45deg,var(--stale) 0 3px,transparent 3px 6px);border:1px solid var(--stale);box-sizing:border-box}
+.cue .g{margin-top:3px;justify-self:center}
+
+/* The lot */
+.lot{display:grid;gap:12px;grid-template-columns:repeat(12,minmax(0,1fr));grid-auto-rows:minmax(0,auto);
+  background-image:linear-gradient(var(--floor-line) 1px,transparent 1px),linear-gradient(90deg,var(--floor-line) 1px,transparent 1px);
+  background-size:24px 24px;padding:14px;border-radius:6px;border:1px solid var(--floor-line)}
+.zone{grid-column:1/-1;font-family:var(--display);font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-size:13px;color:var(--ink-3);margin-top:4px}
+.stage{background:var(--stage);border:1px solid var(--floor-line);border-radius:4px;padding:10px 12px 12px;display:grid;gap:8px;align-content:start;position:relative;min-width:0}
+.stage.lit{box-shadow:inset 0 3px 0 var(--lit)}
+.stage.dim{background:var(--stage-dim)}
+.stage.unreported{background:var(--stage-dim);background-image:repeating-linear-gradient(45deg,transparent 0 8px,color-mix(in srgb,var(--stale) 35%,transparent) 8px 9px)}
+.stage.alarm{outline:2px solid var(--mike);outline-offset:-1px}
+.s-head{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.code{font-family:var(--display);font-weight:800;font-size:22px;letter-spacing:.03em;line-height:1}
+.name{font-size:12px;color:var(--ink-2);font-weight:500}
+.door{font-family:var(--mono);font-size:11px;color:var(--ink-2);white-space:nowrap}
+.state{font-size:12.5px;color:var(--ink-2);margin:0}
+.crew{display:flex;flex-wrap:wrap;gap:6px}
+.crew span{display:inline-flex;align-items:center;gap:5px;font-size:12px;background:var(--floor);border-radius:3px;padding:3px 6px;max-width:100%}
+.crew span em{font-style:normal;font-family:var(--mono);font-size:11px;color:var(--ink-2)}
+.crew span.mikec{background:var(--mike-bg)}
+.crew span.reviewc{background:var(--review-bg)}
+.nocrew{font-family:var(--mono);font-size:11px;color:var(--ink-3)}
+.s-ce{grid-column:span 5}.s-sr{grid-column:span 4}.s-frt{grid-column:span 3}
+.s-em{grid-column:span 6}.s-ss{grid-column:span 3}.s-ac{grid-column:span 3}
+.s-pa{grid-column:span 3}.s-fs{grid-column:span 3}.s-pm{grid-column:span 3}.s-oz{grid-column:span 3}
+.booths{grid-column:1/-1;display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:8px}
+.booth{padding:8px 10px}
+.booth .code{font-size:17px}
+.power{grid-column:1/-1;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}
+.plant{background:var(--stage);border:1px solid var(--floor-line);border-radius:4px;padding:8px 10px;display:grid;gap:2px}
+.plant .k{font-family:var(--display);font-weight:600;letter-spacing:.06em;text-transform:uppercase;font-size:14px}
+.plant .v{font-family:var(--mono);font-size:12px;color:var(--ink-2)}
+.plant.warn{box-shadow:inset 3px 0 0 var(--mike)}
+.plant.stalev{background-image:repeating-linear-gradient(45deg,transparent 0 8px,color-mix(in srgb,var(--stale) 35%,transparent) 8px 9px)}
+.wire{position:absolute;right:-9px;bottom:12px;font-family:var(--mono);font-size:11px;color:var(--mike);background:var(--stage);border:1px dashed var(--mike);border-radius:3px;padding:1px 4px;z-index:2}
+
+/* Legend */
+.legend{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.leg{display:grid;grid-template-columns:22px 1fr;gap:8px;align-items:start;background:var(--stage);border:1px solid var(--floor-line);border-radius:4px;padding:9px 10px}
+.leg .g{margin-top:3px}
+.leg b{display:block;font-weight:600;font-size:13px}
+.leg span{font-size:12.5px;color:var(--ink-2)}
+@media (max-width:760px){
+  .lot{grid-template-columns:1fr}
+  .lot>*{grid-column:1/-1!important}
+  .s-em{order:-3}.s-ce{order:-2}
+  .wire{position:static;transform:none;justify-self:start}
+  h1{font-size:32px}
+}
+@media (prefers-reduced-motion:no-preference){
+  .arrive{animation:arrive 1.6s ease-out 2}
+  @keyframes arrive{50%{box-shadow:0 0 0 4px color-mix(in srgb,var(--mike) 45%,transparent)}}
+}
+.lot{grid-template-columns:repeat(12,minmax(0,1fr))}
+.stage.main{grid-column:span 4}.stage.side{grid-column:span 3}.stage.wide{grid-column:span 6}
+.banner{font-size:13px;color:var(--ink-2);background:var(--stage);border:1px dashed var(--floor-line);border-radius:4px;padding:10px 12px}
+.banner.warn{border-color:var(--mike);color:var(--ink)}
+.say{display:flex;gap:6px;flex-wrap:wrap;width:100%}
+.say input{flex:1 1 220px;min-width:0;font:400 13px var(--body);padding:6px 8px;border-radius:4px;border:1px solid var(--floor-line);background:var(--stage);color:var(--ink)}
+.crew a{color:inherit;text-decoration:none}
+.acts a.btnlink{font:500 12.5px var(--body);border-radius:4px;padding:5px 10px;border:1px solid var(--ink);color:var(--ink);text-decoration:none;margin:0}
+.empty{padding:24px;text-align:center;color:var(--ink-2)}
+
+body{margin:0;background:var(--floor);color:var(--ink);font-family:var(--body)}
+.ro{font-size:12px;color:var(--ink-3);margin:4px 0 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Studio Lot</h1>
+    <span class="stamp" id="stamp">Waiting for the floor manager…</span>
+  </header>
+  <div id="banner" class="banner" hidden></div>
+
+  <section class="sheet" aria-labelledby="cs">
+    <div class="sheet-head">
+      <h2 id="cs">Call sheet · your cues</h2>
+      <span class="stock" id="stock"></span>
+    </div>
+    <ol class="cues" id="cues"><li class="empty">No cues yet. The floor manager fills this every 30 minutes.</li></ol>
+    <p class="stock">Read-only copy. Mike answers these in his private Studio Lot.</p>
+  </section>
+
+  <section class="lot" id="lot" aria-label="The lot"><div class="zone">The lot appears after the floor manager's first pass.</div></section>
+
+  <section aria-labelledby="lg" style="display:grid;gap:10px">
+    <h2 id="lg">What each mark means</h2>
+    <div class="legend">
+      <div class="leg"><i class="g mike"></i><div><b>Your decision</b><span>Only you can choose. Amber diamond.</span></div></div>
+      <div class="leg"><i class="g finger"></i><div><b>Your hand</b><span>A sign-in or a setting only your account can change. Amber triangle.</span></div></div>
+      <div class="leg"><i class="g review"></i><div><b>Dailies</b><span>Finished work to look at. Blue square.</span></div></div>
+      <div class="leg"><i class="g outside"></i><div><b>Waiting on someone else</b><span>Not your cue. Ring.</span></div></div>
+      <div class="leg"><i class="g work"></i><div><b>Working</b><span>Small green dot. Quiet on purpose.</span></div></div>
+      <div class="leg"><i class="g fail"></i><div><b>Stopped</b><span>A crew errored or a service is down. The only red.</span></div></div>
+      <div class="leg"><i class="g stale"></i><div><b>No word</b><span>No report in the expected time. Unknown, not bad.</span></div></div>
+    </div>
+  </section>
+</div>
+<script>
+(() => {
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  const MARK = {decision:"mike", hand:"finger", review:"review", outside:"outside", working:"work", stopped:"fail", stale:"stale"};
+  const glyph = k => `<i class="g ${MARK[k] || "stale"}" aria-label="${esc(k)}"></i>`;
+  let floor = null;
+
+  function ago(iso) {
+    const h = (Date.now() - Date.parse(iso)) / 36e5;
+    if (!isFinite(h)) return "";
+    return h < 1 ? Math.max(1, Math.round(h * 60)) + "m ago" : h < 48 ? Math.round(h) + "h ago" : Math.round(h / 24) + "d ago";
+  }
+
+  function render() {
+    if (!floor) return;
+    const gen = floor.generated_at;
+    const hrs = (Date.now() - Date.parse(gen)) / 36e5;
+    $("stamp").textContent = "Floor manager pass " + ago(gen) + (floor.next_run_at ? " · next " + new Date(floor.next_run_at).toLocaleTimeString([], {hour:"numeric", minute:"2-digit"}) : "");
+    const b = $("banner");
+    if (hrs > 1.5) { b.hidden = false; b.className = "banner warn"; b.textContent = "The floor manager has not run for " + ago(gen).replace(" ago", "") + ". Treat everything below as possibly out of date."; }
+    else if (floor.note) { b.hidden = false; b.className = "banner"; b.textContent = floor.note; }
+    else b.hidden = true;
+
+    $("stock").textContent = `${(floor.cues || []).length} shown · ${floor.stockroom || 0} more in the stockroom`;
+    const cues = floor.cues || [];
+    $("cues").innerHTML = cues.length ? cues.map((c, i) => `
+      <li class="cue ${c.kind === "review" ? "review" : ""}" data-i="${i}">${glyph(c.kind)}
+        <div class="what"><b>${esc(c.title)}</b> ${esc(c.detail || "")}<div class="where">${esc(c.where || "")}</div>
+          </div>
+        <span class="age ${c.age_days >= 3 ? "old" : ""}">${esc(c.age_label || "")}</span></li>`).join("")
+      : `<li class="empty">Nothing needs you right now.</li>`;
+
+    const lot = [];
+    for (const z of floor.zones || []) {
+      lot.push(`<div class="zone">${esc(z.name)}</div>`);
+      for (const s of z.stages || []) {
+        const crew = (s.crew || []).map(c => `<span class="${c.mark === "decision" || c.mark === "hand" ? "mikec" : c.mark === "review" ? "reviewc" : ""}">${glyph(c.mark)}${c.url ? `<a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.title)}</a>` : esc(c.title)} <em>${esc(c.age || "")}</em></span>`).join("");
+        lot.push(`<article class="stage ${esc(z.size || "side")} ${esc(s.look || "dim")}${s.alarm ? " alarm" : ""}">
+          <div class="s-head"><div><div class="code">${esc((s.handle || "").replace("@", ""))}</div><div class="name">${esc(s.name)}</div></div><span class="door">${s.mail ? "✉ " + s.mail + " · " : ""}${esc(s.status_label || "")}</span></div>
+          ${s.state ? `<p class="state">${esc(s.state)}</p>` : ""}
+          ${crew ? `<div class="crew">${crew}</div>` : `<div class="nocrew">${esc(s.crew_note || "no crews checked in")}</div>`}
+        </article>`);
+      }
+    }
+    if ((floor.booths || []).length) {
+      lot.push(`<div class="zone">Booths · never reported</div><div class="booths">` + floor.booths.map(x => `<div class="stage booth unreported"><div class="code">${esc((x.handle || "").replace("@", ""))}</div><div class="name">${esc(x.name)}</div></div>`).join("") + `</div>`);
+    }
+    if ((floor.plants || []).length) {
+      lot.push(`<div class="zone">Power house · if this goes, every stage goes dark</div><div class="power">` + floor.plants.map(p => `<div class="plant ${p.level === "warn" || p.level === "down" ? "warn" : p.level === "stale" ? "stalev" : ""}"><span class="k">${esc(p.name)}</span><span class="v">${esc(p.value)}</span></div>`).join("") + `</div>`);
+    }
+    $("lot").innerHTML = lot.join("");
+  }
+
+  async function load() {
+    try {
+      const r = await fetch("floor.json?t=" + Date.now(), {cache: "no-store"});
+      if (!r.ok) throw new Error(r.status);
+      floor = await r.json(); render();
+    } catch (e) { $("banner").hidden = false; $("banner").textContent = "The floor's data could not be loaded."; }
+  }
+  load(); setInterval(load, 5 * 60e3);
+  setInterval(render, 60e3);
+})();
+</script>
+</body>
+</html>
